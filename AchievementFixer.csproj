@@ -10,11 +10,11 @@
     <Nullable>enable</Nullable>
 
   <!-- Single source of truth for version number -->
-	  <Version>1.3.1</Version>
+	  <Version>1.3.2</Version>
 	<AssemblyVersion>$(Version).0</AssemblyVersion>
 	<FileVersion>$(Version).0</FileVersion>  <!-- for file properties -->
 
-    <GameVersion>1.6.*</GameVersion>
+    <GameVersion>1.7.*</GameVersion>
 
     <!-- Assembly identity -->
     <AssemblyName>AchievementFixer</AssemblyName>
