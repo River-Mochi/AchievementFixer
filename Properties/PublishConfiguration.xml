@@ -7,50 +7,50 @@
 <ShortDescription Value="Earn achievements even with mods enabled. Keeps achievement tracking on. Enjoy :)" />
 <!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
 <LongDescription>
-## Achievement Fixer
+    ## Achievement Fixer
 
-Keeps achievements active even when you have mods.
+    Keeps achievements active even when you have mods.
 
-### How it works
+    ### How it works
 
-*   Just keep it installed - no set up needed.
-*   Re-enables achievements after any city is loaded or switched.
-*   Replaces the in-game warning \["Achievements are disabled because of mods"\].
-*   All source code shown (Github cat icon). No mystery downloads or hidden code with no contact info.
+    *   Just keep it installed - no set up needed.
+    *   Re-enables achievements after any city is loaded or switched.
+    *   Replaces the in-game warning \["Achievements are disabled because of mods"\].
+    *   All source code shown (Github cat icon). No mystery downloads or hidden code with no contact info.
 
-### Notes
+    ### Notes
 
-*   You don't have to enable the Steam Overlay (screenshot). It allows Steam to show a pop-up in the bottom of the game screen whenever you get a new achievement. Otherwise, you have to check the in-game Achievement tab or Steam list to see what you have since the game doesn't show you live when you get an achievement.
-*   Safe to remove any time; does not touch saves.
-*   Remove other achievement mods to avoid conflicts.
-*   The game does not credit for any past progress. This mod prevents **future** misses by keeping the achievement flag true.
-*   Mod does not use Harmony patch; safer and less likely to break with game updates.
+    *   You don't have to enable the Steam Overlay (screenshot). It allows Steam to show a pop-up in the bottom of the game screen whenever you get a new achievement. Otherwise, you have to check the in-game Achievement tab or Steam list to see what you have since the game doesn't show you live when you get an achievement.
+    *   Safe to remove any time; does not touch saves.
+    *   Remove other achievement mods to avoid conflicts.
+    *   The game does not credit for any past progress. This mod prevents **future** misses by keeping the achievement flag true.
+    *   Mod does not use Harmony patch; safer and less likely to break with game updates.
 
-### Support and Feedback
+    ### Support and Feedback
 
-*   Easiest way to support modding is to click Like 👍 (top right).
-*   Feedback on Github or Discord links (right side of page). PRs welcome on Github (cat icon).
+    *   Easiest way to support modding is to click Like 👍 (top right).
+    *   Feedback on Github or [Discord](https://discord.gg/gwXgvtyhjc) link icons (right side of page). PRs welcome on Github (cat icon).
 
-### Advanced tab
+    ### Advanced tab
 
-*   For Past things done before installing the mod; the game will not suddenly give you an achievement.
-*   just need to re-trigger the condition in-game again from scratch (keep this mod installed, and just do same things again). Or use the mod's Advanced tab buttons (if you met the condition before, you deserve it).
-*   Reset button to start over (if you want to do all achievements again for fun).
-*   Easy test is delete the achievement for taking a snapshot photo, then go in game and take a new photo. The achievement appears on Steam and in the game Achievement tab.
+    *   For Past things done before installing the mod; the game will not suddenly give you an achievement.
+    *   just need to re-trigger the condition in-game again from scratch (keep this mod installed, and just do same things again). Or use the mod's Advanced tab buttons (if you met the condition before, you deserve it).
+    *   Reset button to start over (if you want to do all achievements again for fun).
+    *   Easy test is delete the achievement for taking a snapshot photo, then go in game and take a new photo. The achievement appears on Steam and in the game Achievement tab.
 
-### 16 languages complete
+    ### 16 languages complete
 
-*   English, Français, Deutsch, Español, Italiano, Polski, Türkçe, Português Brazilian, Português Portugal, Tiếng Việt, Українська, ไทย Thai, 日本語, 한국어, 简体中文, 繁體中文
+    *   English, Français, Deutsch, Español, Italiano, Polski, Türkçe, Português Brazilian, Português Portugal, Tiếng Việt, Українська, ไทย Thai, 日本語, 한국어, 简体中文, 繁體中文
 
-### Credits
+    ### Credits
 
-*   RiverMochi - author
-*   inspired by Wayzeware's old Achievement Enabler (defunct)
-*   yenyang - code review and technical support.
-*   rcav8tr - method to find game localization keys.
-*   StarQ - technical support.
-*   Necko1996 - testing
-*   and the CS2 modding community for pointers and testing.
+    *   RiverMochi - author
+    *   inspired by Wayzeware's old Achievement Enabler (defunct)
+    *   yenyang - code review and technical support.
+    *   rcav8tr - method to find game localization keys.
+    *   StarQ - technical support.
+    *   Necko1996 - testing
+    *   and the CS2 modding community for pointers and testing.
 
 </LongDescription>
 <!--Thumbnail-->
