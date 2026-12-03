@@ -7,50 +7,78 @@
 <ShortDescription Value="Earn achievements even with mods enabled. Keeps achievement tracking on. Enjoy :)" />
 <!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
 <LongDescription>
-    ## Achievement Fixer
+## Achievement Fixer
 
-    Keeps achievements active even when you have mods.
+#### Keeps achievements active even when you have mods.
+安装模组也能正常解锁成就！中文详情见下方 ↓
 
-    ### How it works
+### How it works
 
-    *   Just keep it installed - no set up needed.
-    *   Re-enables achievements after any city is loaded or switched.
-    *   Replaces the in-game warning \["Achievements are disabled because of mods"\].
-    *   All source code shown (Github cat icon). No mystery downloads or hidden code with no contact info.
+*   Just keep it installed - no set up needed.
+*   Re-enables achievements after any city is loaded or switched.
+*   Replaces the in-game warning \["Achievements are disabled because of mods"\].
+*   All source code shown (Github cat icon). No mystery downloads or hidden code with no contact info.
 
-    ### Notes
+### Notes
 
-    *   You **don't have to enable** the Steam Overlay (screenshot). It allows Steam to show a pop-up in the bottom of the game screen whenever you get a new achievement. Otherwise, you have to check the in-game Achievement tab or Steam list to see what you have since the game doesn't show you live when you get an achievement.
-    *   Safe to remove any time; does not touch saves.
-    *   Remove other achievement mods to avoid conflicts.
-    *   The game does not credit for any past progress. This mod prevents **future** misses by keeping the achievement flag true.
-    *   Mod does not use Harmony patch; safer and less likely to break with game updates.
+*   You **don't have to enable** the Steam Overlay (screenshot). It allows Steam to show a pop-up in the bottom of the game screen whenever you get a new achievement. Otherwise, you have to check the in-game Achievement tab or Steam list to see what you have since the game doesn't show you live when you get an achievement.
+*   Safe to remove any time; does not touch saves.
+*   Remove other achievement mods to avoid conflicts.
+*   The game does not credit for any past progress. This mod prevents **future** misses by keeping the achievement flag true.
+*   Mod does not use Harmony patch; safer and less likely to break with game updates.
 
-    ### Support and Feedback
+### Support and Feedback
 
-    *   Easiest way to support modding is to click Like 👍 (top right).
-    *   Feedback on Github or [Discord](https://discord.gg/gwXgvtyhjc) link icons (right side of page). PRs welcome on Github (cat icon).
+*   Easiest way to support modding is to click Like 👍 (top right).
+*   Feedback on Github or [Discord](https://discord.gg/gwXgvtyhjc) link icons (right side of page). PRs welcome on Github (cat icon).
 
-    ### Advanced tab
+### Advanced tab
 
-    *   For things done in the past before installing the mod; the game will not suddenly give you an achievement.
-    *   just need to re-trigger the condition in-game again from scratch (keep this mod installed, and just do same things again). Or use the mod's Advanced tab buttons (if you met the condition before, you deserve it).
-    *   Reset button to start over (if you want to do all achievements again for fun).
-    *   Easy test is delete the achievement for taking a snapshot photo, then go in game and take a new photo. The achievement appears on Steam and in the game Achievement tab.
+*   For things done in the past before installing the mod; the game will not suddenly give you an achievement.
+*   just need to re-trigger the condition in-game again from scratch (keep this mod installed, and just do same things again). Or use the mod's Advanced tab buttons (if you met the condition before, you deserve it).
+*   Reset button to start over (if you want to do all achievements again for fun).
+*   Easy test is delete the achievement for taking a snapshot photo, then go in game and take a new photo. The achievement appears on Steam and in the game Achievement tab.
 
-    ### 16 languages complete
+### 16 languages complete
 
-    *   English, Français, Deutsch, Español, Italiano, Polski, Türkçe, Português Brazilian, Português Portugal, Tiếng Việt, Українська, ไทย Thai, 日本語, 한국어, 简体中文, 繁體中文
+*   English, Français, Deutsch, Español, Italiano, Polski, Türkçe, Português Brazilian, Português Portugal, Tiếng Việt, Українська, ไทย Thai, 日本語, 한국어, 简体中文, 繁體中文
 
-    ### Credits
+### Credits
 
-    *   RiverMochi - author
-    *   inspired by Wayzeware's old Achievement Enabler (defunct)
-    *   yenyang - code review and technical support.
-    *   rcav8tr - method to find game localization keys.
-    *   StarQ - technical support.
-    *   Necko1996 - testing
-    *   and the CS2 modding community for pointers and testing.
+*   RiverMochi - author
+*   inspired by Wayzeware's old Achievement Enabler (defunct)
+*   yenyang - code review and technical support.
+*   rcav8tr - method to find game localization keys.
+*   StarQ - technical support.
+*   Necko1996 - tester
+*   and the CS2 modding community for pointers and testing.
+
+┌──────────────────────────────────────────┐
+
+## 成就修复 · Achievement Fixer
+
+安装其他模组后，依然可以正常解锁游戏成就！
+
+### 主要功能
+- 安装即可使用，无需任何设置。
+- 每次加载或切换城市时，自动重新启用成就系统。
+- 替换游戏原有的「因使用模组而禁用成就」提示。
+- 支持简体中文设置界面。
+- 不修改城市存档，可随时安全卸载。
+
+### 高级功能
+- 手动解锁或清除指定成就。
+- 支持重置全部成就，重新体验挑战。
+- 之前错过的成就不会自动补发，可重新完成条件，或使用高级选项手动解锁。
+
+### 简单测试
+在模组高级选项中清除 Snapshot（快照）成就，然后进入城市，使用游戏拍照模式拍摄一张照片，即可验证 Steam 成就是否正常解锁。
+
+### 支持作者
+- 作者：River-Mochi
+- 本模组完全免费、开源。
+- 如果你喜欢这个模组，请点击右上角的点赞 👍，让更多玩家发现它！
+- 如有问题或建议，欢迎通过右侧的 GitHub 或 Discord 链接反馈。
 
 </LongDescription>
 <!--Thumbnail-->
