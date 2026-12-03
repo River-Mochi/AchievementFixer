@@ -49,7 +49,7 @@ Or use the mod's Advanced tab buttons (you met the condition before, you deserve
 
 </LongDescription>
 <!--Thumbnail-->
-<Thumbnail Value="Properties/Thumbnail.jpg" />
+<Thumbnail Value="Properties/Thumbnail02.jpg" />
 <!--Screenshot, can be set multiple times-->
 <Screenshot Value="Properties/10-AF-Main-EN.jpg" />
 <Screenshot Value="Properties/12-AF-Main-ZH_CN.jpg" />
